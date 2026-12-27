@@ -122,3 +122,19 @@ main {
 .info-block{
     padding: 18px;
 }
+button {
+  background-color: #a12525; /* Цвет с вашей картинки */
+  color: #282828;            /* Белый текст для хорошего контраста */
+  border: 2px solid #5e1313; /* Тёмно-бордовая рамка */
+  padding: 8px 16px;         /* Внутренние отступы */
+  border-radius: 5px;        /* Скругление углов */
+  font-size: 16px;           /* Размер шрифта */
+  cursor: pointer ;           /* Курсор-рука при наведении */
+}
+
+/* Затемнение кнопки при наведении мыши */
+button:hover {
+  background-color: #F5F5DC;
+}
+
+
