@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="stile.css">
+  <title>Сайт о Плейсе Doors в Roblox</title>
+</head>
+<body>
+<header>
+  <h1>Плейс Doors в Roblox</h1>
+  <nav>
+    <ul>
+      <a href="#up">
+        <li>Что такое DooRS</li>
+      </a>
+      <a href="#middle">
+        <li>поЧему мне нравится</li>
+      </a>
+      <a href="#down">
+        <li>Что можно делать</li>
+      </a>
+      <a href="#table-facts">
+        <li>ВСЕ крупные обновления/события (на даный момент)</li>
+      </a>
+      <a href="#feedback">
+        <li>обратная связь</li>
+      </a>
+    </ul>
+  </nav>
+</header>
+<main>
+  <section id="up">
+    <h2>О Чём эта игра</h2>
+    <p id="p">
+      <strong>Doors</strong> — это хоррор игра, на платформе роблокс
+    </p>
+    <button id="description_1" type="button">Позать описание</button>
+    <button id="description_2" type="button">Скрыть описание</button>
+  </section>
+  <section id="middle">
+    <h2>ПоЧему мне нравится Doors</h2>
+    <p>
+      В ней оЧень много всего Что ты можешь сделать и веселья тоже 😊
+    </p>
+  </section>
+  <h2>Что можно делать в игре</h2>
+  <p>
+    В Doors можно играть одному или с друзьями.Особено всело играть в Battle mode.
+  </p>
+
+  <hr>
+  <section id="down">
+    <h2>Дополнительная информация</h2>
+    <p>
+      Одна из популярных игр в жанре хоррор — <cite>Doors</cite>.
+    </p>
+
+    <p>
+      В этой игре особенно важен
+      <mark>ваше умение играть в нее</mark>
+      , потому Что игра не оЧень простая
+    </p>
+  </section>
+  <section id="links">
+    <a href="https://www.roblox.com/games/6516141723/DOORS" target="_blank" rel="noopener">
+      Игра Doors
+    </a>
+  </section>
+  <section id="gallery_of_game_banner">
+    <h2>Аватарка игры на даный момент</h2>
+    <img id="gallery_main_banner" src="img/1.1.jpg"
+         alt="аватарка игры на даный момент"
+         loading="lazy">
+  </section>
+
+  <section id="gallery_of_entity">
+    <h2>Пару сущность</h2>
+    <img id="few_entity_imges_1" src="gallery-1.png" src="gallery-2.png" src="gallery-3.png" src="gallery-4.png">
+
+
+      <p id="gallery_p"></p>
+      <button id="previous_img" type="button">Превидущая картинка</button>
+      <button id="next_img" type="button">Следующия картинка</button>
+  </section>
+
+  <section id="table-facts" class="info-block">
+    <table>
+      <thead>
+      <tr>
+        <th>
+          дата
+        </th>
+        <th>
+          Создание обновлений
+        </th>
+      </tr>
+      </thead>
+      <tbody>
+      <tr>
+        <td>
+          10 августа 2022 года
+        </td>
+        <td>
+          HOTEL- Игра DooRS в ROblOx(альфа-релиз)
+        </td>
+      </tr>
+      <tr>
+        <td>
+          28 января 2023
+        </td>
+        <td>
+          обновление HOTEL+
+        </td>
+      </tr>
+      <tr>
+        <td>
+          15 марта 2024
+        </td>
+        <td>
+          событие THE HUNT(подэтаж The Backdoor)
+        </td>
+      </tr>
+      <tr>
+        <td>
+          31 августа 2024
+        </td>
+        <td>
+          обновление THE MINES (Этаж 2 / Floor 2)
+        </td>
+      </tr>
+      <tr>
+        <td>
+          20 декабря 2024
+        </td>
+        <td>
+          контентное обновление
+        </td>
+      </tr>
+      <tr>
+        <td>
+          10 августа 2025
+        </td>
+        <td>
+          обновление The Great Outdoors (подэтаж The Street)
+        </td>
+      </tr>
+      <tr>
+        <td>
+          28 августа 2026
+        </td>
+        <td>
+          добавлен подэтаж Архивы (заменил The Rooms)
+        </td>
+      </tr>
+      <tr>
+        <td>
+          3 октября 2026
+        </td>
+        <td>
+          расшерение подэтажа Леснечная клетка (подэтаж The Stairwell)
+        </td>
+      </tr>
+      </tbody>
+    </table>
+  </section>
+  <section id="feedback" class="info-block">
+
+    <form id="feed_back-form">
+      <p>
+        <ladel for="user-email">ваша поЧта (Email)</ladel>
+        <br>
+        <input type="email" id="user-email" name="user-email" required>
+      </p>
+      <p>
+        <ladel for="user-name">ваш ник (Имя)</ladel>
+        <input type="text" id="user-name" name="user-name" required>
+      </p>
+      <p>
+        <ladel for="user-message">Что хотите сказать (Отзыв)</ladel>
+        <br>
+        <textarea id="user-message" name="user-message" rows="10" cols="50"></textarea>
+      </p>
+      <p>
+        <ladel for="reting-input">Оценка от 1 до 5</ladel>
+        <input type="number" id="reting-input" name="rating" man="1" max="5" required>
+      </p>
+      <button type="submit">отправить</button>
+      <button id="add-comment-button" type="button">Добавить комментарий</button>
+      </p>
+    </form>
+    <img id="result-rating" src="" alt="Резальтат оценка" width="160" height="160">
+  </section>
+
+
+  <h3>Комментрии пользователи</h3>
+  <div id="comments-list"></div>
+  <p id="comments-stats">
+
+  <section id="recommend" class="info-block">
+    <h2>Рекоминдация</h2>
+    <div class="grid-item">
+      <p class="grid-list">Рекомаедция 1</p>
+      <p class="grid-list">Рекомаедция 2</p>
+      <p class="grid-list">Рекомаедция 3</p>
+      <p class="grid-list">Рекомаедция 4</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>
+      тони старк
+    </p>
+  </footer>
+</main>
+<script src="main.js" type="module"></script>
+</body>
+</html>

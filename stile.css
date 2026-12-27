@@ -1,0 +1,124 @@
+@font-face {
+    font-family: 'Roblox Doors';
+    src: url('Doors\ Cyrillic\ Font.ttf') format('truetype');
+    font-weight: 400;
+    font-style: normal;
+}
+
+/* Пример использования на сайте */
+body {
+    background: #f7d3a3;
+    font-family: 'Roblox Doors', sans-serif;
+}
+nav ul{
+    list-style-type: none;
+    text-align: center;
+    scroll-behavior: smooth;
+}
+nav li{
+     font-weight: 900;
+     color: goldenrod;
+     scroll-behavior: smooth;
+}
+nav a{
+    text-decoration: none;
+    scroll-behavior: smooth;
+}
+nav li {
+    transition: font-size 0.6s ease-out;
+}
+nav li:hover{
+ color: gold;
+ font-size: 28px;
+}
+img {
+    max-width: 100%;
+    height: auto;
+}
+#gallery {
+ text-align: center;
+}
+table {
+    border-collapse: collapse;
+
+}
+th, td {
+    border:1px dashed black;
+}
+
+input{
+outline: 0px solid #10911f;
+}
+
+input:focus {
+    outline: 2px solid #10911f;
+    background: #1f5729;
+}
+textarea:focus {
+    outline: 2px solid #10911f;
+    background: #1f5729;
+}
+button:focus {
+    outline: 2px solid #37453b;
+    background: #ffffff;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+.info-block {
+    padding: 24px;
+    margin-bottom: 20px;
+    border:2px solid lightgreen;
+}
+body {
+    margin: 0px;
+}
+#up {
+ padding:32px 20px;
+}
+
+main {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 20px;
+}
+nav ul {
+    display: flex;
+    flex-direction: row;
+    gap: 16px;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+
+}
+header {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background: brown;
+}
+.grid-item{
+    padding: 20px;
+    border: 2px soled maroon;
+    background: burlywood;
+}
+
+.grid-list{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+}
+
+nav ul {
+    gap: 10px;
+}
+
+main {
+    padding: 16px;
+}
+
+.info-block{
+    padding: 18px;
+}
